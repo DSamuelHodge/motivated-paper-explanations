@@ -19,13 +19,15 @@ motivated-paper-explanations/
         ├── 10/
         │   └── 2610.31642_fix-for-softmax-and-cross-entropy.md
         └── 12/
-            └── 2612.34793_low-precision-exact-in-expectation.md
+            ├── 2612.34793_low-precision-exact-in-expectation.md
+            └── certsplash_support-summary-decoupling.md
 ```
 
 ## Timeline Index
 
-| Year / Month | arXiv ID | Paper | Authors | Primary Category | Tags | Template |
+| Year / Month | ID / Repo | Paper | Authors | Primary Category | Tags | Template |
 |---|---|---|---|---|---|---|
+| **2026 / 12** | [`certsplash`](https://github.com/DSamuelHodge/certsplash) | [Support–Summary Decoupling in $\alpha$-Entmax Attention (CertSplash)](analyses/2026/12/certsplash_support-summary-decoupling.md) | Derrick Hodge | Attention Mechanisms & Sparse/Paged Kernels | `triton`, `entmax`, `flash-attention`, `paged-kv`, `int8`, `roofline` | v1 |
 | **2026 / 12** | [`2612.34793v1`](https://arxiv.org/abs/2612.34793) | [Large Scale, Low Precision Neural Networks Can Be Exact in Expectation](analyses/2026/12/2612.34793_low-precision-exact-in-expectation.md) | Beuzeville, Latz, Higham | Numerical Analysis & Low-Precision Arithmetic | `math.NA`, `stochastic-rounding`, `low-precision`, `relu`, `unbiasedness` | v1 |
 | **2026 / 10** | [`2610.31642v3`](https://arxiv.org/abs/2610.31642) | [A Fix for Softmax and Cross-Entropy](analyses/2026/10/2610.31642_fix-for-softmax-and-cross-entropy.md) | Barron, Gnanapragasam, Tschannen | Numerical Stability & Loss Primitives | `cs.LG`, `floating-point`, `softmax`, `cross-entropy`, `grokking`, `distillation` | v1 |
 
@@ -35,8 +37,8 @@ See [`categories/README.md`](categories/README.md) for the full taxonomy and cro
 
 - **Numerical Analysis & Low-Precision Arithmetic** (1 paper)
 - **Numerical Stability & Loss Primitives** (1 paper)
+- **Attention Mechanisms & Sparse/Paged Kernels** (1 paper)
 - **Optimization & Manifold Geometry** *(planned)*
-- **Attention Mechanisms & Sparse/Paged Kernels** *(planned)*
 
 ## Templates
 
